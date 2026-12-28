@@ -97,3 +97,8 @@ dt{font:400 1.45em/1.08 var(--head);margin-bottom:.45em;text-wrap:balance}dd{fon
 .fine{max-width:56em;line-height:1.5}#fine{position:relative;z-index:3;background:#1d0f2c;color:#ffe9d2;padding:clamp(28px,5vh,52px) var(--edge);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 48px;font-size:14px}#fine p{margin:0}#fine .fine{flex:0 1 56em}
 .alt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0!important}.plain .alt{position:static;width:auto;height:auto;clip-path:none;margin:.6em 0 0!important;max-width:40em}.as-3d,.plain .as-text{display:none}.plain .as-3d{display:inline}
 .plain #top{position:absolute}.plain #brand,.plain #micline{display:none}
+
+/* the invite */
+[hidden]{display:none!important}.invite dl{margin-top:clamp(10px,2vh,24px)}.invite .cap p{max-width:34em}@media (min-width:761px) and (min-aspect-ratio:1/1){.invite .cap[data-side] p{max-width:35vw}}.invite #facts footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 40px;margin-top:clamp(48px,8vh,84px);font-size:.86em}.whole{white-space:nowrap}
+@media (max-height:520px) and (min-aspect-ratio:1/1){.invite .cap{right:auto;width:44vw;top:64px}.invite .cap p{font-size:16px}}
+.plain .invite #ask{padding:0}.plain .invite #ask .cap{position:static;opacity:1;visibility:visible;padding:0 var(--edge)}.plain .invite #ask .pin{height:auto}.plain .invite #send{display:inline-block;margin:24px var(--edge) 80px;font-size:1.3em}

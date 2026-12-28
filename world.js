@@ -1,5 +1,5 @@
 // The small 3D engine both pages use: a voice, lettering, boxes, and one way of drawing them. No library.
-// index.html adds page.js, blog.html adds blog.js.
+// index.html adds page.js, blog.html adds blog.js, and invite.html adds invite.js.
 const $ = id => document.getElementById(id), all = (q, e = document) => [...e.querySelectorAll(q)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, RAD = Math.PI / 180;
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, t) => a + (b - a) * t, soft = t => t * t * (3 - 2 * t), part = (v, a, b) => clamp((v - a) / (b - a)), ease = (v, a, b) => soft(part(v, a, b));
@@ -94,8 +94,8 @@ addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { pointer.
 
 const follow = () => { for (const k of ['x', 'y']) pointer[k] += ((pointer['t' + k] || 0) - pointer[k]) * .05; };
 /* ---------- the microphone, only if asked ---------- */
-if (!navigator.mediaDevices) $('micline').hidden = true; // browsers only allow the microphone on a secure address
-$('mic').onclick = async () => {
+if (!navigator.mediaDevices && $('micline')) $('micline').hidden = true; // browsers only allow the microphone on a secure address
+if ($('mic')) $('mic').onclick = async () => {
   if (mic) { mic.stream.getTracks().forEach(t => t.stop()); mic.ctx.close(); mic = null; $('mic').textContent = 'Try it with your voice'; $('micnote').textContent = 'The microphone is off again.'; return; }
   try {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: true }), ctx = new AudioContext(), ear = ctx.createAnalyser(); ear.fftSize = 1024; ear.smoothingTimeConstant = .5; ctx.createMediaStreamSource(stream).connect(ear);

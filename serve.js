@@ -2,7 +2,7 @@
 // node serve.js wifi  also opens it to phones on the same Wi-Fi, and prints the address.
 const http = require('http'), fs = require('fs'), path = require('path'), os = require('os'), PORT = 4173;
 const TYPE = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.jpg': 'image/jpeg', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.mp4': 'video/mp4', '.woff2': 'font/woff2' };
-const PUBLIC = /^(index\.html|blog\.html|style\.css|page\.js|mini\.js|world\.js|blog\.js|mark\.js|index\.md|story\.md|llms\.txt|sitemap\.xml|fonts\/[\w .-]+|img\/[\w .-]+)$/; // nothing else in this folder is served
+const PUBLIC = /^(index\.html|blog\.html|style\.css|page\.js|mini\.js|world\.js|blog\.js|invite\.html|invite\.js|invite-lock\.js|mark\.js|index\.md|story\.md|llms\.txt|sitemap\.xml|fonts\/[\w .-]+|img\/[\w .-]+)$/; // nothing else in this folder is served
 const answer = (q, r) => {
   let name; try { name = decodeURIComponent(new URL(q.url, 'http://x').pathname).slice(1) || 'index.html'; } catch { return r.writeHead(400).end(); }
   if (!PUBLIC.test(name) || name.includes('..')) return r.writeHead(404).end('Not found');
