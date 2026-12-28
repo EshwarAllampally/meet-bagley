@@ -1,0 +1,18 @@
+# Bagley
+
+> A free dictation app for Windows 10 and 11, made by Eshwar Allampally as a personal project. Hold two keys, talk, and tidy text appears where the cursor is.
+
+- There is no public download. To try it, send Eshwar a message on LinkedIn: https://www.linkedin.com/in/eshwarallampally
+- It needs a free key from Groq, which turns the speech into text. On Groq's free plan that is up to 4 hours of talking or 200 dictations a day, whichever comes first (checked in December 2026).
+- While dictating, saying the name "Bagley" makes it treat what follows as a request, such as "remove the last sentence".
+- It is unofficial. The name comes from Bagley, the AI in Ubisoft's game Watch Dogs: Legion. Ubisoft did not make or support it.
+- It started from Voxa by bennettc and was written again.
+
+## Pages
+
+- [What Bagley does](https://eshwarallampally.github.io/meet-bagley/index.md): the main page as text
+- [How Bagley happened](https://eshwarallampally.github.io/meet-bagley/story.md): the story of the night it was made
+
+## Optional
+
+- [Voxa](https://github.com/bennettc1213/voxa): the app it started from

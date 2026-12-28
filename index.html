@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bagley: dictation for Windows that tidies what you say</title>
+<meta name="description" content="Bagley is a free dictation app for Windows, made by Eshwar Allampally. Hold two keys, talk, and tidy text appears where your cursor is.">
+<meta name="theme-color" content="#0a3a3f">
+<link rel="icon" href="img/logo.svg">
+<link rel="preload" href="fonts/hedvig-letters-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://eshwarallampally.github.io/meet-bagley/">
+<link rel="alternate" type="text/markdown" href="index.md" title="This page as text">
+<meta name="author" content="Eshwar Allampally">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Bagley"><meta property="og:url" content="https://eshwarallampally.github.io/meet-bagley/">
+<meta property="og:title" content="Say it badly. Bagley types it properly."><meta property="og:description" content="Bagley is a free dictation app for Windows, made by Eshwar Allampally. Hold two keys, talk, and tidy text appears where your cursor is.">
+<meta property="og:image" content="https://eshwarallampally.github.io/meet-bagley/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A heap of spoken words as wooden planks, under the words: Say it badly. Bagley types it properly.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bagley","url":"https://eshwarallampally.github.io/meet-bagley/","image":"https://eshwarallampally.github.io/meet-bagley/img/share.jpg","description":"Bagley is a free dictation app for Windows, made by Eshwar Allampally. Hold two keys, talk, and tidy text appears where your cursor is.","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"featureList":["Hold two keys and talk, in any app","Removes filler words and corrects itself when you change your mind","Changes tone for the app you are writing in","Takes requests when you say its name","Dictionary, snippets and insights"],"author":{"@type":"Person","name":"Eshwar Allampally","url":"https://www.linkedin.com/in/eshwarallampally","sameAs":["https://www.linkedin.com/in/eshwarallampally","https://github.com/EshwarAllampally"]}}</script>
+</head>
+<body>
+<a class="skip" href="?text">Read this page as text only</a><a class="skip" href="#ask">Skip to getting in touch</a>
+<header id="top"><a class="brand" href="#hero"><i id="brand"></i>Bagley</a><nav><a href="blog.html">The story</a><a class="wide" href="#how">How it works</a><a href="#ask">Say hi</a></nav></header>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<main>
+<section id="hero"><i id="how"></i><div class="pin">
+  <div class="cap" data-from="-1" data-to=".42"><h1>Say it badly.<br>Bagley types it properly.</h1><p>Dictation for Windows. Scroll, and watch it tidy up.</p></div>
+  <div class="cap" data-from=".9" data-to="1.42"><h2>Hold two keys</h2><p>In any app.</p><p class="alt">You hold Ctrl and Alt for as long as you talk.</p></div>
+  <div class="cap" data-from="1.46" data-to="2.08"><h2>Talk</h2><p id="micline"><button id="mic">Try it with your voice</button> <span id="micnote">Nothing is recorded or sent.</span></p></div>
+  <div class="cap" data-from="2.5" data-to="3.02"><h2>Let go. It heard everything</h2><p>Even the um.</p><p class="alt">What was said: “um hey Priya the demo is on Thursday no wait Friday at three can you uh book the big room”.</p></div>
+  <div class="cap" data-from="3.08" data-to="3.66"><h2>It keeps what you meant</h2><p>Not Thursday. You changed your mind.</p><p class="alt">The words that don’t belong are thrown out: um, Thursday, no wait, uh.</p></div>
+  <div class="cap" data-from="4.02" data-to="4.62"><h2>And types it at your cursor</h2><p class="alt">What it types: “Hey Priya, the demo is on Friday at 3. Can you book the big room?”</p></div>
+  <div class="cap" data-from="5" data-to="6.55" data-side><h2>Say it once. It knows who’s reading</h2><p class="alt">The same message, in three tones. To a friend: “hi Sam, sorry, running 10 minutes late. start without me and i’ll catch up”. By email: “Hi Sam, Sorry, I am running 10 minutes late. Start without me and I will catch up.” At work, something in between.</p></div>
+  <div class="cap" data-from="7" data-to="8.45" data-side><h2>“Bagley, stop being so polite”</h2><p>Say its name, and it does as it’s told.</p><p class="alt">A long, polite email becomes: “This is my fourth email about the boiler. It is still broken. Send somebody to look at it.” The changes are shown.</p></div>
+  <div class="cap" data-from="8.95" data-to="9.42"><h2>I said Groq. It typed crop</h2></div>
+  <div class="cap" data-from="9.48" data-to="10.05"><h2>Fix it once. It remembers</h2><p class="alt">You correct a word it heard wrong, and the word goes in your dictionary.</p></div>
+  <div class="cap" data-from="10.45" data-to="11.65" data-side="wide"><h2>Say two words.<br>It types the rest</h2><p>For anything you’re tired of typing.</p><p class="alt">Say “my address”, and it types the whole address, down to “The bell is broken. Knock like you mean it.”</p></div>
+  <div class="cap" data-from="12.2" data-to="13.3"><h2>And watch it add up</h2><p>Every day you talked, and all the typing you didn’t do.</p><p class="alt">Every day is a tower, and today is still growing. The app counts your words and the time you saved.</p></div>
+  <div class="cap free" data-from="13.8" data-to="14.62"><h2>Four hours of talking a day. Free</h2><p>Every block is a minute. All you need is a free key from Groq.</p></div>
+  <div class="cap free" data-from="14.68" data-to="15.36"><h2>Two run out, two more step in</h2><p>Groq gives two hours to each of its two listening models. Bagley uses both.</p></div>
+  <div class="cap free" data-from="15.42" data-to="99"><h2>Or 200 dictations, if that comes first</h2><p>Bagley shows you how much is left. These are <a href="https://console.groq.com/docs/rate-limits?tab=free" target="_blank" rel="noopener">Groq’s free limits</a> from December 2026, and they can change.</p></div>
+  <div id="pill" aria-hidden="true"><i id="logo"></i><canvas id="bars" width="132" height="44"></canvas><svg viewBox="0 0 16 16"><path d="M3 8.500l3.500 3.500L13 4.500"/></svg></div>
+</div></section>
+
+<section id="facts"><div class="sheet">
+  <div class="hint"><h2>Have a look around</h2><p>A small copy of the real thing. Touch anything, nothing breaks.</p><p class="alt">The window has Home, Insights, Dictionary, Snippets, Style, Transforms and Scratchpad.</p></div>
+  <div class="frame"><div id="mini"></div></div>
+  <dl>
+    <div><dt>Windows only</dt><dd>10 or 11.</dd></div>
+    <div><dt>You bring a key</dt><dd>A free one from Groq, which does the listening. Bagley shows you where to get it.</dd></div>
+    <div><dt>Groq hears you. I don’t</dt><dd>Your voice goes there, with the text around your cursor. Password boxes are never read.</dd></div>
+    <div><dt>Windows will complain</dt><dd>“Unknown publisher”. That’s me. I haven’t paid for the certificate.</dd></div>
+  </dl>
+</div></section>
+
+<section id="ask"><div class="pin">
+  <div class="cap on"><h2>Want to try it? Let’s talk</h2><p>If you’d like to use Bagley, or just want to chat about it, send me a message. I’d love to hear from you.</p></div>
+  <a id="send" href="https://www.linkedin.com/in/eshwarallampally" target="_blank" rel="noopener"><span>Say hi to Eshwar on LinkedIn</span></a>
+</div></section>
+
+<section id="thanks"><div class="sheet">
+  <h2>I had help</h2>
+  <ul id="stack">
+    <li><a href="https://www.ubisoft.com/en-gb/games/watch-dogs-legion" target="_blank" rel="noopener"><b>Watch Dogs: Legion</b><span>The name comes from Bagley, the AI in this game. It helps you, and mocks you the whole time. Mine has better manners.</span></a></li>
+    <li><a href="https://wisprflow.ai/" target="_blank" rel="noopener"><b>Wispr Flow</b><span>Showed me how good an app like this can be.</span></a></li>
+    <li><a href="https://github.com/bennettc1213/voxa" target="_blank" rel="noopener"><b>Voxa</b><span>By bennettc. The app I tried first, and where this one started.</span></a></li>
+    <li><a href="https://groq.com/" target="_blank" rel="noopener"><b>Groq</b><span>Turns speech into text.</span></a></li>
+    <li><a href="https://claude.com/product/claude-code" target="_blank" rel="noopener"><b>Claude Code</b><span>Helped me build it.</span></a></li>
+    <li><a href="https://savi.fyi/" target="_blank" rel="noopener"><b>savi.fyi</b><span>Thank you for the UI breakdown images of Wispr Flow. They helped me a lot with the design.</span></a></li>
+  </ul>
+  <footer><p>Made by <a href="https://www.linkedin.com/in/eshwarallampally" target="_blank" rel="noopener">Eshwar Allampally</a><br><a class="as-text" href="?text">Read this page as text</a><a class="as-3d" href="./">See this page in 3D</a></p><p class="fine">Bagley is a free personal project, shared as it is, with no guarantees. Watch Dogs and Bagley the character belong to Ubisoft. Other names belong to their owners, and none of them made or support this. I don’t use cookies or tracking here, and your microphone sound never leaves your browser. Something wrong on this page? <a href="mailto:eshwarsworkplace@gmail.com?subject=Bagley%20page">Email me</a> and I’ll fix it.</p></footer>
+</div></section>
+</main>
+<script src="mark.js"></script><script src="world.js"></script><script src="mini.js"></script><script src="page.js"></script>
+</body>
+</html>
