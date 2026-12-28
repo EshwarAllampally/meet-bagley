@@ -40,6 +40,7 @@ The rules it follows:
 - `index.md` and `story.md` are the pages as text. Run `node make-text.js` after changing any words. `llms.txt` is a short summary, written by hand.
 - `?text` after either address shows the words without 3D, for screen readers and anyone who prefers it.
 - The address of the site is in the head of both pages, in `llms.txt`, `sitemap.xml` and `make-text.js`.
+- `googlea096d7d0df8f42e7.html` proves to Google Search Console who owns the site. Keep it, or the proof is lost.
 - There's no `robots.txt`: it only counts at the root of a domain, and without one everything may be read.
 
 ## Being fair to others
